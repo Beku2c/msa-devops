@@ -10,10 +10,10 @@ resources:
 images:
 - name: order-local
   newName: beki71/msa-order
-  newTag: placeholder
+  newTag: "586143910bb1"
 - name: inventory-v1-local
   newName: beki71/msa-inventory
-  newTag: placeholder
+  newTag: "586143910bb1"
 - name: inventory-v2-local
   newName: beki71/msa-inventory
   newTag: placeholder
