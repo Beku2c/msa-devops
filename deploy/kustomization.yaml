@@ -1,0 +1,19 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: msa-lab
+resources:
+- namespace.yaml
+- order.yaml
+- inventory-v1.yaml
+- order-service.yaml
+- inventory-service.yaml
+images:
+- name: order-local
+  newName: beki71/msa-order
+  newTag: placeholder
+- name: inventory-v1-local
+  newName: beki71/msa-inventory
+  newTag: placeholder
+- name: inventory-v2-local
+  newName: beki71/msa-inventory
+  newTag: placeholder
