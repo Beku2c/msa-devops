@@ -1,1 +1,1 @@
-module.exports = { version: 'v1', implementation: 'Original stock check' };
+module.exports = { version: 'v2', implementation: 'Updated stock check' };
