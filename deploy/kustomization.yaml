@@ -5,6 +5,7 @@ resources:
 - namespace.yaml
 - order.yaml
 - inventory-v1.yaml
+- inventory-v2.yaml
 - order-service.yaml
 - inventory-service.yaml
 images:
@@ -16,4 +17,4 @@ images:
   newTag: "586143910bb1"
 - name: inventory-v2-local
   newName: beki71/msa-inventory
-  newTag: placeholder
+  newTag: "280790fabcb0"
